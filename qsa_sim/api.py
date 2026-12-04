@@ -76,6 +76,7 @@ app = FastAPI(
     license_info={"name": "IBM"},
     terms_of_service="https://www.ibm.com/support/customer/csol/terms/?id=i126-9425",
     lifespan=app_lifespan,
+    telemetry={"logs": False},
 )
 app.add_middleware(
     CORSMiddleware,
